@@ -1,27 +1,410 @@
 <!DOCTYPE html>
 <html>
+
 <head>
     <title>Ronak Nirwan | Game Developer</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;500;700&display=swap" rel="stylesheet">    
 </head>
 
 <body>
 
-<header>
-    <h1>Ronak Nirwan</h1>
-    <p>Game Developer</p>
+<div class="top-socials" aria-label="Social links">
+    <a href="https://www.linkedin.com/in/ronak-nirwan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A2.02 2.02 0 0 0 3.22 5c0 1.1.9 2 2 2h.03a2 2 0 1 0 0-4ZM20.78 12.66c0-3.47-1.85-5.08-4.32-5.08-1.99 0-2.88 1.1-3.38 1.87V8.5H9.7c.04.63 0 11.5 0 11.5h3.38v-6.42c0-.34.02-.68.13-.92.27-.68.89-1.38 1.93-1.38 1.36 0 1.9 1.04 1.9 2.57V20H20.4v-6.93Z"/>
+        </svg>
+    </a>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ronaknirwan.work@gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.01l9 6 9-6V7H3Zm18 10V9.43l-8.43 5.62a1 1 0 0 1-1.14 0L3 9.43V17h18Z"/>
+        </svg>
+    </a>
+    <a href="https://ronak-nirwan.itch.io" target="_blank" rel="noopener noreferrer" aria-label="Itch.io">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.9 9.2c-.15-.35-.44-.65-.8-.83l-2.72-1.36L15.9 4.8A1.94 1.94 0 0 0 14.2 4H9.8a1.94 1.94 0 0 0-1.7.8L6.62 7 3.9 8.37c-.36.18-.65.48-.8.83L2 11.7V15c0 .37.3.68.68.68h1.07a2.7 2.7 0 0 0 5.4 0h5.7a2.7 2.7 0 0 0 5.4 0h1.07c.38 0 .68-.3.68-.68v-3.3L20.9 9.2Zm-3.6.14 1.96.98.74 1.85v1.46h-.43a2.7 2.7 0 0 0-5.14 0H9.57a2.7 2.7 0 0 0-5.14 0H4v-1.46l.74-1.85 1.96-.98.93 1.4c.18.26.47.42.78.42H9.2c.38 0 .72-.22.89-.56l.78-1.56h2.26l.78 1.56c.17.34.51.56.89.56h.79c.31 0 .6-.16.78-.42l.93-1.4ZM6.45 15.3a.68.68 0 1 1 1.35 0 .68.68 0 0 1-1.35 0Zm9.75 0a.68.68 0 1 1 1.35 0 .68.68 0 0 1-1.35 0Z"/>
+        </svg>
+    </a>
+</div>
+
+<div class="background"></div>
+
+<header class="hero snap-section" id="home">
+
+    <h1 class="name">Ronak Nirwan</h1>
+
+    <p class="typing" id="typingText"></p>
+
+<div class="nav">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+</div>
+
 </header>
 
-<nav>
-    <a href="/">Home</a>
-    <a href="/projects.html">Projects</a>
-    <a href="/blog.html">Blog</a>
-</nav>
+<section id="about" class="about snap-section">
 
-<section>
-    <h2>Featured Project</h2>
-    <p>Ice & Water Multiplayer Game</p>
+<h2>About</h2>
+
+<div class="about-content">
+<p>
+I'm currently a final-year Computer Science student at Swami Keshwanand Institute of Technology, Jaipur, and for the past few years I've been focused on learning and building gameplay systems using Unity and C#.
+</p>
+
+<p>
+Most of my work revolves around gameplay mechanics, modular systems, and multiplayer features. I enjoy breaking down game ideas into smaller systems and figuring out how those systems interact with each other. Over time this has led me to explore things like multiplayer architecture, physics-driven mechanics, and scalable gameplay frameworks.
+</p>
+
+<p>
+Alongside working with Unity, I'm also currently developing a lightweight game engine in C++ using OpenGL as my final-year project. The goal of this project is to better understand how rendering pipelines, engine architecture, and lower-level graphics systems work under the hood.
+</p>
+
+<p>
+Through internships, team projects, and game jams, I've had the opportunity to work in collaborative environments where ideas quickly turn into playable mechanics. I enjoy rapid prototyping, experimenting with systems, and iterating until the gameplay feels right.
+</p>
+
+<p>
+Right now I'm looking for opportunities where I can continue growing as a gameplay programmer, contribute to real projects, and keep learning about the technical side of game development.
+</p>
+</div>
+
 </section>
+
+<section id="experience" class="about snap-section">
+
+<h2>Experience</h2>
+
+<div class="experience-content">
+
+<article class="experience-entry">
+<h3>Konkan Coasts Studios</h3>
+<p class="experience-role">Game Developer Intern</p>
+<p class="experience-date">Sep 2025 - Dec 2025</p>
+
+<p>
+During this internship I worked on a supermarket simulation game built in Unity. My work mainly focused on implementing gameplay systems that interacted with the existing project architecture.
+</p>
+
+<p>
+I designed and implemented several core mechanics including a day-night cycle, day progression system, order management logic, and item inspection features. Because the project already had an established codebase, a large part of the challenge was integrating new systems without breaking existing functionality.
+</p>
+
+<p>
+This experience helped me understand how production Unity projects are structured and reinforced the importance of writing modular, maintainable systems following SOLID principles.
+</p>
+</article>
+
+<article class="experience-entry">
+<h3>ChroMagic Games Studio</h3>
+<p class="experience-role">Game Developer Intern</p>
+<p class="experience-date">Jul 2025 - Sep 2025</p>
+
+<p>
+At ChroMagic Games Studio I worked closely with a game designer to turn gameplay ideas into working systems. My main focus was implementing the physics-driven domino gameplay mechanic that formed the core of the project.
+</p>
+
+<p>
+This involved designing systems for domino placement, stable physics interactions, and predictable chain reactions so that the gameplay felt reliable and visually satisfying.
+</p>
+
+<p>
+One of the key goals was to make the system editor-friendly and modular, allowing designers to quickly build levels and experiment with different domino setups.
+</p>
+</article>
+
+<article class="experience-entry">
+<h3>Manimantech Pvt Ltd</h3>
+<p class="experience-role">Part-time Unity Programmer Intern</p>
+<p class="experience-date">Feb 2025 - May 2025</p>
+
+<p>
+In this role I contributed to the development of an aviator-style real-money game. My responsibilities included implementing core application features and integrating external services that were required for the platform.
+</p>
+
+<p>
+I worked with integrations such as Razorpay payments, Google authentication, and PAN verification systems, helping connect gameplay features with backend-related services.
+</p>
+
+<p>
+This internship exposed me to the practical side of building commercial applications where gameplay systems interact with real-world services and security considerations.
+</p>
+</article>
+
+</div>
+
+</section>
+
+<section id="projects" class="about snap-section">
+
+<h2>Projects</h2>
+
+<div class="projects-grid">
+
+<!-- Ice & Water -->
+
+<article class="project-card project-card--right project-reveal" tabindex="0">
+
+<div class="project-image-wrap">
+<img src="images/icewater_thumb.png" class="project-image" alt="Ice & Water Multiplayer thumbnail">
+</div>
+
+<div class="project-card-body">
+<p class="project-eyebrow">Multiplayer Gameplay</p>
+<h3>Ice & Water Multiplayer</h3>
+
+<p class="project-desc">
+Fast-paced tag gameplay built with Unity Netcode, custom stamina tuning, and mobile-friendly controls.
+</p>
+
+<div class="project-tags">
+<span>Unity</span>
+<span>C#</span>
+<span>Netcode</span>
+<span>Mobile</span>
+</div>
+</div>
+
+<div class="project-preview" aria-hidden="true">
+<div class="project-preview-media" data-video-link="https://www.youtube.com/watch?v=D7NdO8aa1tU" data-thumbnail="https://i.ytimg.com/vi/D7NdO8aa1tU/hqdefault.jpg" data-video-title="Ice & Water Multiplayer gameplay video"></div>
+
+<div class="project-preview-content">
+<p class="project-preview-label">Gameplay Preview</p>
+<h4>Ice & Water Multiplayer</h4>
+<p class="project-preview-desc">
+Competitive multiplayer tag experience featuring lobby flow, freeze and unfreeze mechanics, and stamina-based movement balancing.
+</p>
+
+<p class="project-preview-heading">Key Systems</p>
+<ul>
+<li>Multiplayer lobby using Netcode</li>
+<li>Freeze and unfreeze gameplay mechanics</li>
+<li>Stamina-based movement system</li>
+<li>Mobile-optimized controls</li>
+</ul>
+
+<div class="project-links">
+<a href="https://github.com/Ronak-Nirwan/Ice-Water" target="_blank" rel="noopener noreferrer">GitHub</a>
+<a href="https://www.youtube.com/watch?v=D7NdO8aa1tU" target="_blank" rel="noopener noreferrer">Gameplay Video</a>
+<a href="https://ronak-nirwan.itch.io/ice-water" target="_blank" rel="noopener noreferrer">Android Build</a>
+</div>
+</div>
+</div>
+
+</article>
+
+<!-- Domino Game -->
+
+<article class="project-card project-card--right project-reveal" tabindex="0">
+
+<div class="project-image-wrap">
+<img src="images/domino_thumb.png" class="project-image" alt="Domino Physics System thumbnail">
+</div>
+
+<div class="project-card-body">
+<p class="project-eyebrow">Physics Tooling</p>
+<h3>Domino Physics System</h3>
+
+<p class="project-desc">
+Editor-friendly domino placement and satisfying toppling behavior designed for quick level iteration.
+</p>
+
+<div class="project-tags">
+<span>Unity</span>
+<span>C#</span>
+<span>Physics</span>
+<span>Tools</span>
+</div>
+</div>
+
+<div class="project-preview" aria-hidden="true">
+<div class="project-preview-media" data-video-link="https://www.youtube.com/watch?v=5wlmwWSf4v4" data-thumbnail="https://i.ytimg.com/vi/5wlmwWSf4v4/hqdefault.jpg" data-video-title="Domino Physics System gameplay video"></div>
+
+<div class="project-preview-content">
+<p class="project-preview-label">Gameplay Preview</p>
+<h4>Domino Physics System</h4>
+<p class="project-preview-desc">
+Physics-driven domino prototype focused on stable placement, checkpoint progression, and reusable tooling for content creation.
+</p>
+
+<p class="project-preview-heading">Key Systems</p>
+<ul>
+<li>Grid-based domino placement</li>
+<li>Stable physics toppling interactions</li>
+<li>Checkpoint objective system</li>
+<li>Resettable domino state manager</li>
+</ul>
+
+<div class="project-links">
+<a href="https://www.youtube.com/watch?v=5wlmwWSf4v4" target="_blank" rel="noopener noreferrer">Gameplay Video</a>
+</div>
+</div>
+</div>
+
+</article>
+
+
+<!-- Chair Force One -->
+
+<article class="project-card project-card--left project-reveal" tabindex="0">
+
+<div class="project-image-wrap">
+<img src="images/chairforce_thumb.png" class="project-image" alt="Chair Force One thumbnail">
+</div>
+
+<div class="project-card-body">
+<p class="project-eyebrow">Arcade Prototype</p>
+<h3>Chair Force One</h3>
+
+<p class="project-desc">
+PC combat prototype built around physics-driven movement, collisions, and short-session arcade intensity.
+</p>
+
+<div class="project-tags">
+<span>Unity</span>
+<span>C#</span>
+<span>Physics</span>
+<span>PC</span>
+</div>
+</div>
+
+<div class="project-preview" aria-hidden="true">
+<div class="project-preview-media" data-video-link="https://www.youtube.com/watch?v=MskWjWA8uaY" data-thumbnail="https://i.ytimg.com/vi/MskWjWA8uaY/hqdefault.jpg" data-video-title="Chair Force One gameplay video"></div>
+
+<div class="project-preview-content">
+<p class="project-preview-label">Gameplay Preview</p>
+<h4>Chair Force One</h4>
+<p class="project-preview-desc">
+Arcade-style prototype exploring punchy collisions, fast combat loops, and playful physics-led encounters.
+</p>
+
+<p class="project-preview-heading">Highlights</p>
+<ul>
+<li>Physics-based gameplay interactions</li>
+<li>Fast arcade combat mechanics</li>
+<li>Prototype gameplay experimentation</li>
+</ul>
+
+<div class="project-links">
+<a href="https://www.youtube.com/watch?v=MskWjWA8uaY" target="_blank" rel="noopener noreferrer">Gameplay Video</a>
+<a href="https://zombi3d.itch.io/chair-force-one" target="_blank" rel="noopener noreferrer">Windows Build</a>
+</div>
+</div>
+</div>
+
+</article>
+
+</div>
+
+</section>
+
+<section id="blog" class="about snap-section">
+
+<h2>Blog</h2>
+
+<p>
+Development notes, technical breakdowns, and devlogs about gameplay programming,
+AI systems, and multiplayer architecture.
+</p>
+
+<article class="blog-card">
+<p class="blog-label">Blog Draft Area</p>
+<h3>Game Engine in C++ & OpenGL</h3>
+<p class="blog-intro">
+The engine is currently being developed using the following technologies:
+
+C++ as the primary programming language
+
+OpenGL as the rendering API
+
+GLFW for window creation and input handling
+
+GLAD for loading OpenGL functions
+
+These tools provide a minimal but powerful setup for building a custom rendering pipeline and experimenting with low-level graphics programming.
+</p>
+
+<div class="blog-placeholder">
+<p>
+As part of my final year at Swami Keshwanand Institute of Technology, Jaipur, I am currently developing a lightweight game engine using C++ and OpenGL. After working with Unity for several years and building gameplay systems for different projects, I became increasingly curious about what happens behind the scenes of a game engine. While engines like Unity and Unreal provide powerful abstractions, I wanted to explore the lower-level systems that make real-time rendering and game architecture possible.
+
+This project is my attempt to understand those fundamentals by building a simple but extensible game engine from scratch. The goal is not to recreate a full production engine, but to learn how core systems such as rendering, window management, and engine architecture work together at a lower level.</p>
+
+<p>
+Working primarily with Unity has given me a strong understanding of gameplay programming and system design, but many of the underlying processes are abstracted away by the engine. Building my own engine allows me to explore concepts such as the graphics pipeline, shader management, memory handling, and rendering architecture in a much deeper way.
+
+By implementing these systems myself, I am gaining a clearer understanding of how modern engines are structured internally and how they manage performance-critical tasks.
+</p>
+
+<p>
+Planned Features
+
+As I continue working on the engine, I plan to gradually introduce more systems that are commonly found in modern game engines. Some of the planned features include:
+
+A basic Entity Component System (ECS) architecture
+
+Scene management for organizing game objects
+
+Resource management for shaders and textures
+
+Input abstraction for handling different control systems
+
+A simple rendering framework for both 2D and 3D objects
+
+These additions will allow the engine to evolve from a simple rendering demo into a more structured environment for experimentation and learning.
+</p>
+
+</div>
+</article>
+
+</section>
+
+<section id="contact" class="about snap-section">
+
+<h2>Contact</h2>
+
+<div class="contact-links">
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=ronaknirwan.work@gmail.com" target="_blank" rel="noopener noreferrer">
+    <span class="contact-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+            <path d="M3 5h18a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Zm0 2v.01l9 6 9-6V7H3Zm18 10V9.43l-8.43 5.62a1 1 0 0 1-1.14 0L3 9.43V17h18Z"/>
+        </svg>
+    </span>
+    <span>ronaknirwan.work@gmail.com</span>
+</a>
+<a href="https://www.linkedin.com/in/ronak-nirwan" target="_blank" rel="noopener noreferrer">
+    <span class="contact-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+            <path d="M6.94 8.5H3.56V20h3.38V8.5ZM5.25 3A2.02 2.02 0 0 0 3.22 5c0 1.1.9 2 2 2h.03a2 2 0 1 0 0-4ZM20.78 12.66c0-3.47-1.85-5.08-4.32-5.08-1.99 0-2.88 1.1-3.38 1.87V8.5H9.7c.04.63 0 11.5 0 11.5h3.38v-6.42c0-.34.02-.68.13-.92.27-.68.89-1.38 1.93-1.38 1.36 0 1.9 1.04 1.9 2.57V20H20.4v-6.93Z"/>
+        </svg>
+    </span>
+    <span>linkedin.com/in/ronak-nirwan</span>
+</a>
+<a href="https://github.com/Ronak-Nirwan" target="_blank" rel="noopener noreferrer">
+    <span class="contact-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+            <path d="M12 .5A12 12 0 0 0 8.2 23.9c.6.1.82-.26.82-.58l-.02-2.04c-3.34.73-4.05-1.6-4.05-1.6-.54-1.39-1.33-1.75-1.33-1.75-1.09-.74.08-.72.08-.72 1.2.09 1.84 1.24 1.84 1.24 1.08 1.84 2.82 1.31 3.5 1 .1-.78.42-1.31.76-1.61-2.66-.3-5.47-1.33-5.47-5.92 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.16 0 0 1.01-.32 3.3 1.23A11.5 11.5 0 0 1 12 6.32c1.02 0 2.05.14 3 .41 2.29-1.55 3.3-1.23 3.3-1.23.66 1.64.24 2.86.12 3.16.77.84 1.24 1.91 1.24 3.22 0 4.6-2.81 5.62-5.49 5.91.43.38.82 1.12.82 2.26l-.01 3.35c0 .32.21.7.82.58A12 12 0 0 0 12 .5Z"/>
+        </svg>
+    </span>
+    <span>github.com/Ronak-Nirwan</span>
+</a>
+<a href="https://ronak-nirwan.itch.io" target="_blank" rel="noopener noreferrer">
+    <span class="contact-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+            <path d="M20.9 9.2c-.15-.35-.44-.65-.8-.83l-2.72-1.36L15.9 4.8A1.94 1.94 0 0 0 14.2 4H9.8a1.94 1.94 0 0 0-1.7.8L6.62 7 3.9 8.37c-.36.18-.65.48-.8.83L2 11.7V15c0 .37.3.68.68.68h1.07a2.7 2.7 0 0 0 5.4 0h5.7a2.7 2.7 0 0 0 5.4 0h1.07c.38 0 .68-.3.68-.68v-3.3L20.9 9.2Zm-3.6.14 1.96.98.74 1.85v1.46h-.43a2.7 2.7 0 0 0-5.14 0H9.57a2.7 2.7 0 0 0-5.14 0H4v-1.46l.74-1.85 1.96-.98.93 1.4c.18.26.47.42.78.42H9.2c.38 0 .72-.22.89-.56l.78-1.56h2.26l.78 1.56c.17.34.51.56.89.56h.79c.31 0 .6-.16.78-.42l.93-1.4ZM6.45 15.3a.68.68 0 1 1 1.35 0 .68.68 0 0 1-1.35 0Zm9.75 0a.68.68 0 1 1 1.35 0 .68.68 0 0 1-1.35 0Z"/>
+        </svg>
+    </span>
+    <span>ronak-nirwan.itch.io</span>
+</a>
+</div>
+
+</section>
+
+<script src="script.js"></script>
 
 </body>
 </html>
