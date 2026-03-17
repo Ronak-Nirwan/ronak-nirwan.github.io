@@ -4,10 +4,23 @@
     box-sizing:border-box;
 }
 
+
 body{
     font-family: 'Roboto Condensed', sans-serif;
     background:#1c1c1c;
     color:#e5e5e5;
+}
+
+body{
+user-select:none;
+-webkit-user-select:none;
+-moz-user-select:none;
+-ms-user-select:none;
+}
+
+img{
+-webkit-user-drag:none;
+user-drag:none;
 }
 
 .top-socials{
